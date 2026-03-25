@@ -1,0 +1,83 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <header>
+          <h1 align="center">Contatos e Redes Sociais</h1>
+     </header>
+
+
+     <section>
+     <nav align="center">
+     <ul class="menu"> <!--menu-->
+       <li>
+            <a href="index.html">🏠Home</a>
+       </li> 
+       
+       <li>
+            <a href="sobre.html">👤Sobre</a>
+       </li>
+       
+       <li>
+            <a href="portfolio.html">📂Portfólio</a>
+       </li>
+       
+       <li>
+            <a href="novidades.html">🚀Novidades</a>
+       </li>
+       
+       <li>
+            <a href="#" class="ativo">✉️Contatos</a>
+       </li>
+     </ul>
+     </nav>
+     
+    
+     <article> 
+
+          <fieldset>
+               <legend><strong>Formulário para Contato:</strong></legend>
+          <form 
+               action="mailto:sergiomartinsfilho.rj@gmail.com"
+               method="get"
+               enctype="text/plain"> <!--dados enviados legiveis-->
+
+               <p><label for="i_nome">Nome Completo:</label> <!--label quando quero manipular variavel-->
+               <input type="text" name="nome" id="i_nome" placeholder="Digite seu nome" required></p> <!--required=obrigatorio-->
+               <p><label for="i_email">Email:</label>
+               <input type="email" name="email" id="i_email" placeholder="Digite seu email" required></p>
+               Assunto:
+               <select name="assunto">
+                    <option value="ES">Oportunidade de Estágio/Trabalho</option>
+                    <option value="PR">Dúvida sobre Projeto Técnico</option>
+                    <option value="GA">Parceria em Projetos de Games</option>
+               </select>
+               <p><label for="i_mensagem">Mensagem:</label> <br>
+               <textarea name="body" id="i_mensagem" placeholder="Gostou do meu portfólio ou quer trocar uma ideia sobre tecnologia? Sinta-se à vontade para me mandar uma mensagem!"></textarea> <!--textarea pra expandir a area da mensagem-->
+               <p><input type="submit" value="Enviar"></p>
+          </form>
+          </fieldset>
+
+          <fieldset>
+               <legend><strong>Redes Sociais:</strong></legend>
+               <p>💼 Linkedin: <a href="https://www.linkedin.com/in/sergiomartinss/"><button>Clique aqui para acessar!</button></a></p>
+               <p>🐙 Github: <a href="https://github.com/sneedelicious"><button>Clique aqui para acessar!</button></a></p>
+               <p>Localização: Anil, Rio de Janeiro</p>
+          </fieldset>
+
+     </article>
+
+     </section>
+
+     <footer>
+     <p><strong>👨‍💻Sérgio Martins Filho</strong></p>
+     <p><small>2026 | Desenvolvido para o Trabalho de Aplicações Web - 🎓 Ciência da Computação - UVA</small></p>
+     <p><small>📍Anil, Rio de Janeiro - RJ</small></p>
+     </footer>
+</body>
+</html>

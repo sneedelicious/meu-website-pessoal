@@ -1,0 +1,155 @@
+.white{
+    color: white;
+}
+
+h1{
+    color: black;
+}
+p{
+    text-justify: auto;
+}
+legend{
+    font-size: 30;
+}
+fieldset{
+    background-color: lightcyan;
+    border: 2px solid blue;
+    border-radius: 8px; /*borda arredondada*/
+    padding: 10px;
+}
+ul {
+    display: inline; /*para de quebrar linha*/
+    list-style: none; /*tira as bolinhas da lista*/
+    padding: 0;      
+}
+li{
+    display: inline-block;   
+}    
+button{
+    background-color: lightblue;
+    color: black;
+    border: 2px solid blue;
+    border-radius: 8px;
+    cursor: pointer; /*mãozinha ao passar em cima*/
+    font-size: 15;
+}
+hr{
+    height: 2px;
+    background-color: blue;
+    border: none;
+}
+.link{
+    padding: 15px 30px; 
+    font-size: 18px; 
+    cursor: pointer;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: white;
+}
+
+header{
+  background-color: rgb(37, 201, 201);
+  padding: 20px;
+  text-align: center;
+  font-size: 30px;
+  color: black;
+  border-radius: 8px;
+  height: 100px;
+}
+
+nav ul{
+  list-style-type: none;
+  padding: 0;
+}
+
+article{
+  padding: 0px;
+  width: 100%;
+  background-color: white;
+  min-height: 300px;
+}
+
+footer{
+  background-color: #042849;
+  padding: 10px;
+  text-align: center;
+  color: white;
+  border-radius: 8px;
+}
+
+section::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.menu {
+    display: flex;          /* Alinha os itens lado a lado modernamente */
+    list-style: none;       /* Remove as bolinhas */
+    padding: 0;
+    margin: 0;
+    background-color: lightblue;
+    border: 1px solid blue;
+    border-radius: 8px;
+}
+
+/* 2. Cada item da lista (li) */
+.menu li {
+    border-right: 1px solid blue; /* Divisória entre os botões */
+}
+
+/* 3. Os links/botões dentro do menu */
+.menu li a {
+    display: block;          /* Faz o link ocupar todo o espaço do botão */
+    padding: 10px 20px;      /* Aqui você regula o "preenchimento" (espaço interno) */
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 4. Efeito de passar o mouse (Hover) */
+.menu li a:hover {
+    background-color: #042849;
+    color: white;
+}
+
+/* 5. Ajuste no NAV para centralizar tudo */
+nav {
+    display: flex;
+    justify-content: center; /* Centraliza o menu horizontalmente */
+    align-items: center;     /* Centraliza verticalmente */
+    background: rgb(44, 145, 170);
+    height: 60px;            /* Altura fixa para o header do menu */
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Classe para o link da página atual */
+.ativo {
+    background-color: black !important; /* Um cinza escuro/preto */
+    color: white !important;            /* Letra branca para dar leitura */
+    font-weight: bold;                 /* Deixa o texto em negrito */
+}
+
+/* Container que segura as imagens */
+.galeria {
+    display: flex;          /* Ativa o Flexbox para centralizar */
+    justify-content: center; /* Alinha o grupo de fotos no centro horizontal */
+    align-items: center;    /* Alinha o grupo de fotos no centro vertical (opcional) */
+    gap: 15px;               /* Dá um espaço igual entre cada foto */
+    padding: 10px;
+}
+
+/* Tamanho e Estilo de cada foto */
+.foto {
+    width: 200px;           /* DEFINE A LARGURA IGUAL PARA TODAS (ajuste o valor se quiser) */
+    height: 200px;          /* DEFINE A ALTURA IGUAL PARA TODAS (ajuste o valor se quiser) */
+    object-fit: cover;      /* Corta a imagem para preencher o quadrado sem achatar */
+    
+    /* Mantendo o tema visual: */
+    border: 2px solid blue; 
+    border-radius: 10px;
+}
+
