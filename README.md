@@ -11,5 +11,8 @@ O site apresenta minha trajetória acadêmica, interesses profissionais e projet
 * CSS3
 * Git & GitHub (para versionamento e hospedagem)
 
+## 🔗 Link do Site
+Você pode visualizar o projeto online aqui: https://sneedelicious.github.io/meu-website-pessoal/
+
 ---
 *Desenvolvido por Sergio – Estudante de Ciência da Computação @ UVA*
